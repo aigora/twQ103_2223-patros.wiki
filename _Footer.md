@@ -1,5 +1,7 @@
 ![LOGO ABM](https://github.com/aigora/twQ103_2223-patros/assets/101094610/ff40bd11-e493-485e-958b-3f103f1402fb)
-![image](https://github.com/aigora/twQ103_2223-patros/assets/101094610/f2e39b3b-f7a5-4af5-9b39-dd5a913df64c)
+ABM es una aplicación inovadora que proporcina información valiosa sobre la pureza del agua en los barrios de Arganzuela, Madrid. 
+Nuestra dedicación a recopilar datos precisos y ofrecer actualizaciones en tiempo real garantiza que los ususrios puedan tomar decisiones informadas sobre el consumo de agua. 
+Esperamos que nuestra aplicación ayude a mejorar la calidad de vida de los residentes em Arganzuela y que encuentren en ABM ua herramienta confiable para acceder a información sobre la pureza del agua en sus barrios. 
 
 <img width="953" alt="cookies no" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/5ab3f1f8-bdbc-4a06-aa2e-129196e8af12">
 
