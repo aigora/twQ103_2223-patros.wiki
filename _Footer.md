@@ -6,9 +6,11 @@
 
 <img width="944" alt="cookies si" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/018fe4da-1350-4c00-8129-dd0e1ab8ce14">
 
+<img width="948" alt="despues de cookies si le das a no registrar" 
+
 
 FLUJOGRAMA DE LA APLICACION
-<img width="948" alt="despues de cookies si le das a no registrar" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/d12026f0-2c28-47c2-93ed-de975d74747c">
+src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/d12026f0-2c28-47c2-93ed-de975d74747c">
 
 
 
