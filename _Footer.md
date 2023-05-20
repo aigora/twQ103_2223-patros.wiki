@@ -11,6 +11,8 @@ Esperamos que nuestra aplicación ayude a mejorar la calidad de vida de los resi
 
 <img width="948" alt="despues de cookies si le das a no registrar" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/d12026f0-2c28-47c2-93ed-de975d74747c">
 
+![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/a70dd780-d036-4ab3-bde6-d8ffe84fcdcf)
+
 
 FLUJOGRAMA DE LA APLICACION
 ![Flujograma infor](https://github.com/aigora/twQ103_2223-patros/assets/100997662/3a940764-420c-43c3-a05e-59e1a0b56b34)
