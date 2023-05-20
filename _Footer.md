@@ -15,13 +15,13 @@ Información NO aceptada:
 <img width="948" alt="despues de cookies si le das a no registrar" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/d12026f0-2c28-47c2-93ed-de975d74747c">
 
 Información aceptada y ususario correcto
-![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/2989ccdb-a2da-489a-abb0-211d47cd0fb6)
+![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/04ae62fe-c08b-4d73-b576-8331a2ce5aed)
 
 Error al introducir ususario o contraseña. Te dara la opción de 3 intentos con un posteririo conometro de 15 segundos para volver a intentarlo 
-![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/571142a7-d136-4e99-a70e-7ef8363fa83a)
+![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/731ba52c-d683-4278-8bc6-5a7f5ac1c24a)
 
 Una vez pasado los 15 segundos vuelve a intentarlo: 
-![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/1713bef6-0880-4ca5-a285-f34c7d3abed8)
+![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/81b7d5d0-6a60-4cfe-a1e4-ec8aeb63f0fb)
 
 Una vez dentro de la aplicación ya puedes elegir la informacio que deseas: 
 
