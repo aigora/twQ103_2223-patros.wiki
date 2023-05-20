@@ -11,13 +11,10 @@ Cookies NO acepadas:
 Cookies SI aceptadas: 
 <img width="944" alt="cookies si" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/018fe4da-1350-4c00-8129-dd0e1ab8ce14">
 
-Información aceptada:  
+Información NO aceptada:  
 <img width="948" alt="despues de cookies si le das a no registrar" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/d12026f0-2c28-47c2-93ed-de975d74747c">
 
-Información NO aceptada: 
-![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/54a78560-5baf-4d73-832e-817066ff009e)
-
-Error al introducir ususario o contraseña, te dara la ooccion de 3 intentos con un posteririo conometro de 15 segundos para volver a intentarlo 
+Información aceptada
 ![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/2989ccdb-a2da-489a-abb0-211d47cd0fb6)
 
 Error al introducir ususario o contraseña, te dara la ooccion de 3 intentos con un posteririo conometro de 15 segundos para volver a intentarlo 
