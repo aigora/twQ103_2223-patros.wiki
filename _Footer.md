@@ -23,7 +23,7 @@ Error al introducir ususario o contraseña. Te dara la opción de 3 intentos con
 Una vez pasado los 15 segundos vuelve a intentarlo: 
 ![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/1713bef6-0880-4ca5-a285-f34c7d3abed8)
 
-Una vez dentro de la aplicación ya puedes elegir la informacio que deseeas: 
+Una vez dentro de la aplicación ya puedes elegir la informacio que deseas: 
 
 FLUJOGRAMA DE LA APLICACION
 ![Flujograma infor](https://github.com/aigora/twQ103_2223-patros/assets/100997662/3a940764-420c-43c3-a05e-59e1a0b56b34)
