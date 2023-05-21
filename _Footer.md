@@ -34,9 +34,7 @@ A continuación, podemos elegir si hacer la media, o bien, el mínimo o el máxi
 Al elegir ya el dato numérico del que queremos saber infromación, debemos elegir sobre que aspecto del agua queremos saber dicha infromación:
 <img width="316" alt="Captura de pantalla 2023-05-21 191749" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/aa6c163b-5354-492e-8c72-2e2865b52419">
 
-Elegimos el dato que queramos, y la aplicación lo calcula:
-
-<img width="160" alt="Captura de pantalla 2023-05-21 191826" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/eaf5eba5-76b4-4198-9145-522844dd613f">
+Elegimos el dato que queramos, y la aplicación lo calcula:   <img width="160" alt="Captura de pantalla 2023-05-21 191826" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/eaf5eba5-76b4-4198-9145-522844dd613f">
 
 Nos va a pedir que sigamos elijiendo información sobre el barrio seleccionado, hasta que no demos a la opción 5-Salir de la aplicación, que nos sacaría del programa por completo, y acabaría el programa.  
 <img width="716" alt="image" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/c3bd38c0-3f75-47bf-9927-c984707eed01">
