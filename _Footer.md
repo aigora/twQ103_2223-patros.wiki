@@ -17,7 +17,7 @@ Información NO aceptada:
 Información aceptada y usuario correcto
 ![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/04ae62fe-c08b-4d73-b576-8331a2ce5aed)
 
-Error al introducir usuario o contraseña. Te dará la opción de 3 intentos con un posterior cronómetro de 15 segundos para volver a intentarlo 
+Error al usuario introducir o contraseña. Te dará la opción de 3 intentos con un posterior cronómetro de 15 segundos para volver a intentarlo 
 ![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/731ba52c-d683-4278-8bc6-5a7f5ac1c24a)
 
 Una vez pasado los 15 segundos vuelve a intentarlo: 
