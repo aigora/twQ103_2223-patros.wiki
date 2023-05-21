@@ -37,7 +37,7 @@ Se tiene que elegir, sobre que aspecto del agua quieres obtener infromación, va
 Elegimos el dato que queramos, y la aplicación lo calcula. Aqui el programa ya terminaría, y nos sacaría directamente.   
 <img width="199" alt="Captura de pantalla 2023-05-21 213450" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/a9e8e9b8-3722-4bec-9363-73f9081d15dc">
 
-También tenemos la opción 4-Salir del programa. La cual nos sacaríapor completo, y acabaría el programa. 
+También tenemos la opción 4-Salir del programa. La cual nos sacaría por completo, y acabaría el programa. 
 <img width="589" alt="Captura de pantalla 2023-05-21 213552" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/90c6fbf1-c83d-4eef-882d-ce2e5b2efeb0">
 
 
