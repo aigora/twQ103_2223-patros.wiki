@@ -24,19 +24,22 @@ Una vez pasado los 15 segundos vuelve a intentarlo:
 ![image](https://github.com/aigora/twQ103_2223-patros/assets/100997662/81b7d5d0-6a60-4cfe-a1e4-ec8aeb63f0fb)
 
 Una vez dentro de la aplicación ya puedes elegir la información que deseas: 
-Elegimos que queremos ver la información sobre el barrio de Atocha a principios de año (enero) de 2021:
+
+Elegimos (por ejemplo) que queremos ver la información sobre el barrio de Atocha a principios de año (enero) de 2021:
 <img width="936" alt="Captura de pantalla 2023-05-21 191442" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/cc278876-3bfa-4a95-8a64-7c80e7135aa6">
 
-A continuación, podemos elegir, si hacer la media de los datos del barrio elegido, o bien, el mínimo de todos los datos o el máximo.
+A continuación, podemos elegir si hacer la media de los datos del barrio elegido, o bien, el mínimo o el máximo de todos los datos.
 <img width="711" alt="Captura de pantalla 2023-05-21 191510" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/50b47dee-3cc9-4723-82e0-2e96a4044b5e">
+
 Al elegir ya el dato numérico del que queremos saber infromación, debemos elegir sobre que aspecto del agua queremos saber dicha infromación:
 <img width="316" alt="Captura de pantalla 2023-05-21 191749" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/aa6c163b-5354-492e-8c72-2e2865b52419">
-Elegimos el dato que qureamos, y nos lo calcula:
+
+Elegimos el dato que queramos, y la aplicación lo calcula:
 <img width="160" alt="Captura de pantalla 2023-05-21 191826" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/eaf5eba5-76b4-4198-9145-522844dd613f">
 
 Nos va a pedir que sigamos elijiendo infromación sobre la que queremos saber sobre nuestro barrio seleccionado, hasta que no demos a la opción 5.Salir del programa, que nos sacaría del programa por completo. 
-<img width="697" alt="buena" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/613af768-2475-4efc-a91a-0f91f00ddd40">
-<img width="702" alt="Captura de pantalla 2023-05-21 193140" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/72c1deba-0aa5-4598-83d9-2b2121203f25">
+<img width="716" alt="image" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/c3bd38c0-3f75-47bf-9927-c984707eed01">
+
 
 
 
