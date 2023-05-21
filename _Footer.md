@@ -34,10 +34,10 @@ A continuación, tenemos que volver a indicar el nombre del fichero del que quer
 Se tiene que elegir, sobre que aspecto del agua quieres obtener infromación, vamos a coger el pH por ejemplo. Una vez elegido esto, se puede decicir si hacer la media, o bien, el mínimo o el máximo de todos los datos. 
 <img width="616" alt="Captura de pantalla 2023-05-21 213428" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/c6f67e69-0901-4715-8031-e87ee0abccb1">
 
-Elegimos el dato que queramos, y la aplicación lo calcula. Aqui el programa ya terminaría, y nos sacaría directamente.   
+Elegimos el dato que queramos, y la aplicación lo calcula.    
 <img width="199" alt="Captura de pantalla 2023-05-21 213450" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/a9e8e9b8-3722-4bec-9363-73f9081d15dc">
 
-También tenemos la opción 4-Salir del programa. La cual nos sacaría por completo, y acabaría el programa. 
+Se repite este bucle y nos estaría todo el rtao preguntando que dato numérico queremos obtener, hasta que no demos a la opción 4-Salir del programa. La cual nos sacaría por completo, y acabaría el programa. 
 <img width="589" alt="Captura de pantalla 2023-05-21 213552" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/90c6fbf1-c83d-4eef-882d-ce2e5b2efeb0">
 
 
