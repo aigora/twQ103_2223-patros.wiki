@@ -28,16 +28,18 @@ Una vez dentro de la aplicación ya puedes elegir la información que deseas:
 Elegimos (por ejemplo) que queremos ver la información sobre el barrio de Atocha a principios de año (enero) de 2021:
 <img width="936" alt="Captura de pantalla 2023-05-21 191442" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/cc278876-3bfa-4a95-8a64-7c80e7135aa6">
 
-A continuación, podemos elegir si hacer la media, o bien, el mínimo o el máximo de todos los datos.
-<img width="711" alt="Captura de pantalla 2023-05-21 191510" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/50b47dee-3cc9-4723-82e0-2e96a4044b5e">
+A continuación, tenemos que volver a indicar el nombre del fichero del que queremos obtener datos numéricos:
+<img width="917" alt="Captura de pantalla 2023-05-21 213356" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/1033a07b-a322-4981-bd41-622653056843">
 
-Al elegir ya el dato numérico del que queremos saber infromación, debemos elegir sobre que aspecto del agua queremos saber dicha infromación:
-<img width="316" alt="Captura de pantalla 2023-05-21 191749" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/aa6c163b-5354-492e-8c72-2e2865b52419">
+Se tiene que elegir, sobre que aspecto del agua quieres obtener infromación, vamos a cpger el pH por ejemplo. Una vez elegido esto, se puede decicir si hacer la media, o bien, el mínimo o el máximo de todos los datos. 
+<img width="616" alt="Captura de pantalla 2023-05-21 213428" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/c6f67e69-0901-4715-8031-e87ee0abccb1">
 
-Elegimos el dato que queramos, y la aplicación lo calcula:   <img width="160" alt="Captura de pantalla 2023-05-21 191826" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/eaf5eba5-76b4-4198-9145-522844dd613f">
+Elegimos el dato que queramos, y la aplicación lo calcula. Aqui el programa ya terminaría, y nos sacaría directamente.   
+<img width="199" alt="Captura de pantalla 2023-05-21 213450" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/a9e8e9b8-3722-4bec-9363-73f9081d15dc">
 
-Nos va a pedir que sigamos elijiendo información sobre el barrio seleccionado, hasta que no demos a la opción 5-Salir de la aplicación, que nos sacaría del programa por completo, y acabaría el programa.  
-<img width="716" alt="image" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/c3bd38c0-3f75-47bf-9927-c984707eed01">
+También tenemos la opción 4-Salir del programa. La cual nos sacaríapor completo, y acabaría el programa. 
+<img width="589" alt="Captura de pantalla 2023-05-21 213552" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/90c6fbf1-c83d-4eef-882d-ce2e5b2efeb0">
+
 
 
 
