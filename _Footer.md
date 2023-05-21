@@ -43,7 +43,7 @@ Elegimos el dato que queramos, y la aplicación lo calcula.
 <img width="644" alt="Captura de pantalla 2023-05-21 225646" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/d99c293a-0296-4952-bbdf-b56ab87b5531">
 
 
-Se repite este bucle y nos estaría todo el rtao preguntando que dato numérico queremos obtener, hasta que no demos a la opción 'N', es decir, que no quieres Saber más información sobre la pureza del agua. La cual nos sacaría por completo, y acabaría el programa. 
+Se repite este bucle y nos estaría todo el rtao preguntando que dato numérico queremos obtener, hasta que no demos a la opción 'N', es decir, que no quieres saber más información sobre la pureza del agua. La cual nos sacaría por completo, y acabaría el programa. 
 <img width="649" alt="image" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/8dfd5178-6000-491c-9582-1406f669f216">
 
 
