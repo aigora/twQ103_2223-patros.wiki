@@ -28,17 +28,24 @@ Una vez dentro de la aplicación ya puedes elegir la información que deseas:
 Elegimos (por ejemplo) que queremos ver la información sobre el barrio de Atocha a principios de año (enero) de 2021:
 <img width="936" alt="Captura de pantalla 2023-05-21 191442" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/cc278876-3bfa-4a95-8a64-7c80e7135aa6">
 
-A continuación, tenemos que volver a indicar el nombre del fichero del que queremos obtener datos numéricos:
-<img width="917" alt="Captura de pantalla 2023-05-21 213356" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/1033a07b-a322-4981-bd41-622653056843">
+A continuación, tenemos que elegir si seguir o no adelante con la aplicación. Si decidimos que no, nos salimos diretamente del programa. 
+<img width="575" alt="Captura de pantalla 2023-05-21 225727" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/303a5017-b58e-49e0-ae55-3ef2da18ed13">
+
+Si elegimos que seguimos adelante y queremos saber mas información sobre la pureza del agua,tenemos que volver a indicar el nombre del fichero del que queremos obtener datos numéricos:
+<img width="876" alt="Captura de pantalla 2023-05-21 225604" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/fdb2343f-23d3-4ae5-8b4c-57ac74f43a1b">
+
 
 Se tiene que elegir, sobre que aspecto del agua quieres obtener infromación, vamos a coger el pH por ejemplo. Una vez elegido esto, se puede decicir si hacer la media, o bien, el mínimo o el máximo de todos los datos. 
-<img width="616" alt="Captura de pantalla 2023-05-21 213428" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/c6f67e69-0901-4715-8031-e87ee0abccb1">
+<img width="630" alt="Captura de pantalla 2023-05-21 225626" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/9faa77af-dfb0-4b1f-a8d7-ce37b23a6639">
+
 
 Elegimos el dato que queramos, y la aplicación lo calcula.    
-<img width="199" alt="Captura de pantalla 2023-05-21 213450" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/a9e8e9b8-3722-4bec-9363-73f9081d15dc">
+<img width="644" alt="Captura de pantalla 2023-05-21 225646" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/d99c293a-0296-4952-bbdf-b56ab87b5531">
 
-Se repite este bucle y nos estaría todo el rtao preguntando que dato numérico queremos obtener, hasta que no demos a la opción 4-Salir del programa. La cual nos sacaría por completo, y acabaría el programa. 
-<img width="589" alt="Captura de pantalla 2023-05-21 213552" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/90c6fbf1-c83d-4eef-882d-ce2e5b2efeb0">
+
+Se repite este bucle y nos estaría todo el rtao preguntando que dato numérico queremos obtener, hasta que no demos a la opción 'N', es decir, que no quieres Saber más información sobre la pureza del agua. La cual nos sacaría por completo, y acabaría el programa. 
+<img width="649" alt="image" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/8dfd5178-6000-491c-9582-1406f669f216">
+
 
 
 
