@@ -31,7 +31,7 @@ Elegimos (por ejemplo) que queremos ver la información sobre el barrio de Atoch
 A continuación, tenemos que volver a indicar el nombre del fichero del que queremos obtener datos numéricos:
 <img width="917" alt="Captura de pantalla 2023-05-21 213356" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/1033a07b-a322-4981-bd41-622653056843">
 
-Se tiene que elegir, sobre que aspecto del agua quieres obtener infromación, vamos a cpger el pH por ejemplo. Una vez elegido esto, se puede decicir si hacer la media, o bien, el mínimo o el máximo de todos los datos. 
+Se tiene que elegir, sobre que aspecto del agua quieres obtener infromación, vamos a coger el pH por ejemplo. Una vez elegido esto, se puede decicir si hacer la media, o bien, el mínimo o el máximo de todos los datos. 
 <img width="616" alt="Captura de pantalla 2023-05-21 213428" src="https://github.com/aigora/twQ103_2223-patros/assets/101094610/c6f67e69-0901-4715-8031-e87ee0abccb1">
 
 Elegimos el dato que queramos, y la aplicación lo calcula. Aqui el programa ya terminaría, y nos sacaría directamente.   
